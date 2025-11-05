@@ -1,0 +1,15 @@
+<odoo>
+    <record id="view_order_form_zoho_so" model="ir.ui.view">
+        <field name="name">sale.order.form.zoho.so</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Zoho Sales Order">
+                    <field name="zoho_so_number"/>
+                    <button name="action_fetch_zoho_so" type="object" string="Fetch from Zoho" class="btn-primary"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
